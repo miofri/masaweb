@@ -1,5 +1,7 @@
 # Metropolia Space Association — website
 
+## ./apps/api is not yet in use!!! all data currently shown is in a static array within the components.
+
 A mobile-first website for a new student-led space and technology association.
 It uses React and plain CSS for the interface, and Express for a small public
 API. The retro instrument-panel design uses dark blue, amber, red, cyan and
