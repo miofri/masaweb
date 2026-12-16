@@ -48,8 +48,8 @@ function About() {
         </div>
 
         <p>
-          We are just getting started. Metropolia Space Association is a place for students to come
-          together, learn about space and explore ideas beyond the classroom.
+          Metropolia Space Association is a place for students to come together, learn about space
+          and explore ideas beyond the classroom. We are just getting started.
         </p>
       </div>
     </section>
@@ -104,8 +104,8 @@ export default function Home() {
   return (
     <>
       <Hero />
-      <About />
-      <Directory />
+      {/*<About />
+      <Directory />*/}
     </>
   );
 }

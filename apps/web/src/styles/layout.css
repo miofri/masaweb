@@ -8,6 +8,7 @@
   display: flex;
   flex-direction: column;
   min-height: 100vh;
+  min-height: 100svh;
 }
 
 .main-content {
@@ -64,6 +65,32 @@
   color: var(--color-amber);
   font: 700 14px/1.2 var(--font-mono);
   letter-spacing: -0.035em;
+}
+
+/* Reveal the wordmark character by character on initial load. */
+.brand-name {
+  display: block;
+  width: max-content;
+  white-space: nowrap;
+
+  animation: typewriter 1s steps(16, end) both;
+}
+
+@keyframes typewriter {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+/* Respect the visitor's accessibility preferences. */
+@media (prefers-reduced-motion: reduce) {
+  .brand-name {
+    animation: none;
+  }
 }
 
 .brand-text small {

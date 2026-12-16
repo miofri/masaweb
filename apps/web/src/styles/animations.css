@@ -1,0 +1,104 @@
+/* --------------------------------------------------
+   Startup screen
+   Decorative signal acquisition animation.
+   -------------------------------------------------- */
+
+.boot-screen {
+  min-height: 100vh;
+  min-height: 100svh;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+
+  background: var(--color-background);
+}
+
+.signal-visualiser {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 6px;
+
+  height: 80px;
+}
+
+.signal-bar {
+  display: block;
+
+  width: 12px;
+  height: var(--signal-height);
+
+  background: var(--color-green);
+
+  transform-origin: bottom;
+
+  animation: signal-acquire 170ms ease-out both;
+  animation-delay: var(--signal-delay);
+}
+
+/* Grow each bar upwards from its base. */
+
+@keyframes signal-acquire {
+  from {
+    transform: scaleY(0.04);
+    opacity: 0.25;
+  }
+
+  to {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+}
+
+/* Reveal the status once the signal bars have appeared. */
+
+.boot-status {
+  color: var(--color-green);
+
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+
+  animation: signal-status 1ms 425ms both;
+}
+
+@keyframes signal-status {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+/* --------------------------------------------------
+   Main website entrance
+   -------------------------------------------------- */
+
+.page-enter {
+  animation: page-fade-in 250ms ease-out both;
+}
+
+@keyframes page-fade-in {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+/* Accessibility: respect reduced-motion preferences. */
+
+@media (prefers-reduced-motion: reduce) {
+  .signal-bar,
+  .boot-status,
+  .page-enter {
+    animation: none;
+  }
+}

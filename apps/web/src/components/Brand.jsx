@@ -10,7 +10,7 @@ export default function Brand() {
       <img className="brand-mark" src="/mark.svg" alt="" width="42" height="42" />
 
       <span className="brand-text">
-        METROPOLIA SPACE
+        <span className="brand-name">METROPOLIA SPACE</span>
         <small>ASSOCIATION / MSA</small>
       </span>
     </Link>

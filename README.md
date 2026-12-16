@@ -9,64 +9,6 @@ green. All artwork is original, editable vector artwork made for this prototype.
 admin panel, payment functionality or real telemetry. Team and project records
 are demonstration content; replace them before publishing.
 
-## Quick start (WSL Ubuntu, Linux or macOS)
-
-Use Node.js 22.12 or newer (Node 24 LTS recommended) and npm. In WSL, keeping the
-repository under your Linux home directory rather than `/mnt/c` usually improves
-file-watching performance.
-
-From the repository root:
-
-```bash
-node --version
-npm --version
-npm ci
-npm run dev
-```
-
-Open <http://localhost:5173> for the website. Express runs on port 3001; visit
-<http://localhost:3001/api/v1/health> to check it. Stop both with Ctrl+C.
-
-This is an npm **workspace**: install once at the root, not separately inside
-`apps/web` and `apps/api`. The lockfile is committed for reproducible installs.
-Use `npm install` when adding or updating packages. The two display fonts are npm
-dependencies and require no manual system font installation.
-
-### npm install-script approval
-
-Newer npm versions may ask you to explicitly approve dependency install scripts.
-The root package manifest already allows the specific esbuild version in this
-starter's lockfile, which Vite uses to build the site. If you update dependencies
-and receive another warning, inspect the package and script before approving it.
-
-```bash
-npm install-scripts ls
-# Example, ONLY if this exact version was reviewed and is pending:
-npm install-scripts approve esbuild@0.28.2
-npm rebuild esbuild
-```
-
-Older npm versions may not provide the `install-scripts` command. Do not disable
-dependency-script protections globally. Commit the reviewed manifest and lockfile
-changes together.
-
-### Other useful commands
-
-| Command                       | Purpose                                              |
-| ----------------------------- | ---------------------------------------------------- |
-| `npm run dev`                 | Start Vite and Express with development reload       |
-| `npm run build`               | Build frontend into `apps/web/dist/`                 |
-| `npm start`                   | Run Express, including the built frontend if present |
-| `npm test`                    | Run API, service and repository tests                |
-| `npm run format`              | Format JavaScript, JSX, CSS, JSON and Markdown       |
-| `npm run format:check`        | Check formatting without changing files              |
-| `npm run dev -w @mission/web` | Start only the frontend                              |
-| `npm run dev -w @mission/api` | Start only the API                                   |
-
-To test the built site locally, stop the development servers, run
-`npm run build` and then `npm start`. Open <http://localhost:3001>.
-For public hosting, use HTTPS and set `NODE_ENV=production` on the server.
-
 ## Source layout
 
 ```text
@@ -138,3 +80,61 @@ cp apps/web/.env.example apps/web/.env.local
 
 If changing the API port, set the corresponding Vite proxy target. Do not commit
 local environment files or secrets. No external API key is needed.
+
+## Quick start (WSL Ubuntu, Linux or macOS)
+
+Use Node.js 22.12 or newer (Node 24 LTS recommended) and npm. In WSL, keeping the
+repository under your Linux home directory rather than `/mnt/c` usually improves
+file-watching performance.
+
+From the repository root:
+
+```bash
+node --version
+npm --version
+npm ci
+npm run dev
+```
+
+Open <http://localhost:5173> for the website. Express runs on port 3001; visit
+<http://localhost:3001/api/v1/health> to check it. Stop both with Ctrl+C.
+
+This is an npm **workspace**: install once at the root, not separately inside
+`apps/web` and `apps/api`. The lockfile is committed for reproducible installs.
+Use `npm install` when adding or updating packages. The two display fonts are npm
+dependencies and require no manual system font installation.
+
+### npm install-script approval
+
+Newer npm versions may ask you to explicitly approve dependency install scripts.
+The root package manifest already allows the specific esbuild version in this
+starter's lockfile, which Vite uses to build the site. If you update dependencies
+and receive another warning, inspect the package and script before approving it.
+
+```bash
+npm install-scripts ls
+# Example, ONLY if this exact version was reviewed and is pending:
+npm install-scripts approve esbuild@0.28.2
+npm rebuild esbuild
+```
+
+Older npm versions may not provide the `install-scripts` command. Do not disable
+dependency-script protections globally. Commit the reviewed manifest and lockfile
+changes together.
+
+### Other useful commands
+
+| Command                       | Purpose                                              |
+| ----------------------------- | ---------------------------------------------------- |
+| `npm run dev`                 | Start Vite and Express with development reload       |
+| `npm run build`               | Build frontend into `apps/web/dist/`                 |
+| `npm start`                   | Run Express, including the built frontend if present |
+| `npm test`                    | Run API, service and repository tests                |
+| `npm run format`              | Format JavaScript, JSX, CSS, JSON and Markdown       |
+| `npm run format:check`        | Check formatting without changing files              |
+| `npm run dev -w @mission/web` | Start only the frontend                              |
+| `npm run dev -w @mission/api` | Start only the API                                   |
+
+To test the built site locally, stop the development servers, run
+`npm run build` and then `npm start`. Open <http://localhost:3001>.
+For public hosting, use HTTPS and set `NODE_ENV=production` on the server.

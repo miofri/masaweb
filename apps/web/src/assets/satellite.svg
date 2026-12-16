@@ -3,6 +3,42 @@
   <desc>Original stylized technical illustration for MSA, not a physical model or live data.</desc>
 
   <!-- Reusable patterns and clipping shapes. IDs are local to this SVG. -->
+  <style>
+  .orbit-track {
+    stroke-dasharray: 10 6;
+    animation: orbit-flow 2s linear 2;
+  }
+
+  @keyframes orbit-flow {
+    from {
+      stroke-dashoffset: 0;
+    }
+
+    to {
+      stroke-dashoffset: 16;
+    }
+  }
+
+  .spacecraft-float {
+  animation: float 2.4s ease-in-out 2;
+}
+
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0);
+    }
+
+    50% {
+      transform: translateY(-5px);
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .orbit-track, .spacecraft-float {
+      animation: none;
+    }
+  }
+</style>
+
   <defs>
     <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
       <path d="M30 0H0V30" stroke="#254769" stroke-width="0.6" />
@@ -136,7 +172,7 @@
   </g>
 
   <!-- Layer 4: red orbit and blue construction lines. -->
-  <ellipse cx="300" cy="336" rx="268" ry="94"
+  <ellipse class="orbit-track" cx="300" cy="336" rx="268" ry="94"
            transform="rotate(-24 300 336)"
            stroke="#ff5148" stroke-width="1.6" stroke-dasharray="7 5" />
   <path d="M34 192L300 42 566 192M300 42v133M34 192h532"
@@ -144,31 +180,33 @@
 
   <!-- Layer 5: spacecraft drawn around local origin (0,0), then moved and tilted.
        Change the translate numbers to move the entire spacecraft together. -->
-  <g id="spacecraft" transform="translate(300 177) rotate(-23)"
-     stroke="#ffb34b" stroke-width="1.8" stroke-linejoin="round">
+  <g class="spacecraft-float">
+    <g id="spacecraft" transform="translate(300 177) rotate(-23)"
+      stroke="#ffb34b" stroke-width="1.8" stroke-linejoin="round">
 
-    <!-- Body: three polygon-like paths make a simple isometric box. -->
-    <path d="M-36 -36L7 -55 46 -35 4 -15Z" fill="#54341a" />
-    <path d="M-36 -36V41L4 63V-15Z" fill="#241c12" />
-    <path d="M4 -15L46 -35V42L4 63Z" fill="#412713" />
-    <path d="M-25 -22L-7 -12V25L-25 15Z M14 -8L34 -18V15L14 25Z" />
-    <path d="M-36 0H-64M46 0h24" />
+      <!-- Body: three polygon-like paths make a simple isometric box. -->
+      <path d="M-36 -36L7 -55 46 -35 4 -15Z" fill="#54341a" />
+      <path d="M-36 -36V41L4 63V-15Z" fill="#241c12" />
+      <path d="M4 -15L46 -35V42L4 63Z" fill="#412713" />
+      <path d="M-25 -22L-7 -12V25L-25 15Z M14 -8L34 -18V15L14 25Z" />
+      <path d="M-36 0H-64M46 0h24" />
 
-    <!-- Solar panel rectangles and their internal cell grid. -->
-    <g id="solar-panels" fill="#163258" stroke="#6acff2">
-      <path d="M-64 -34L-185 -34V35H-64Z M70 -34H191V35H70Z" />
-      <path d="M-185 -34v69 M70 -34v69" />
-      <path d="M-165 -34v69 M90 -34v69" />
-      <path d="M-145 -34v69 M110 -34v69" />
-      <path d="M-125 -34v69 M130 -34v69" />
-      <path d="M-105 -34v69 M150 -34v69" />
-      <path d="M-85 -34v69 M170 -34v69" />
-      <path d="M-185 -11h121m-121 23h121M70 -11h121M70 12h121" />
+      <!-- Solar panel rectangles and their internal cell grid. -->
+      <g id="solar-panels" fill="#163258" stroke="#6acff2">
+        <path d="M-64 -34L-185 -34V35H-64Z M70 -34H191V35H70Z" />
+        <path d="M-185 -34v69 M70 -34v69" />
+        <path d="M-165 -34v69 M90 -34v69" />
+        <path d="M-145 -34v69 M110 -34v69" />
+        <path d="M-125 -34v69 M130 -34v69" />
+        <path d="M-105 -34v69 M150 -34v69" />
+        <path d="M-85 -34v69 M170 -34v69" />
+        <path d="M-185 -11h121m-121 23h121M70 -11h121M70 12h121" />
+      </g>
+
+      <!-- Antenna at the top of the spacecraft. -->
+      <path d="M7 -55V-89M-9 -89h32M7 -89v-11" />
+      <circle cx="7" cy="-102" r="2" fill="#ffb34b" />
     </g>
-
-    <!-- Antenna at the top of the spacecraft. -->
-    <path d="M7 -55V-89M-9 -89h32M7 -89v-11" />
-    <circle cx="7" cy="-102" r="2" fill="#ffb34b" />
   </g>
 
   <!-- Layer 6: annotation leaders, corner markers and text. -->
