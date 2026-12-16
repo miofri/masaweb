@@ -50,6 +50,7 @@ export function createApp({
   });
 
   const catalog = createCatalogService(repositories);
+
   app.use('/api/v1', createPublicRouter(catalog));
   app.use('/api', sendNotFound);
 
