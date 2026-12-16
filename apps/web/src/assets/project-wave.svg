@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 132"
+     fill="none" stroke="#6acff2" color="#6acff2">
+  <defs>
+    <pattern id="grid" width="24" height="22" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V22" stroke="#6acff2" stroke-width="0.7" opacity="0.16" />
+    </pattern>
+  </defs>
+  <rect width="320" height="132" stroke="none" fill="url(#grid)" />
+  <!-- Stylized RF waveform; not measurement data. -->
+  <path d="M15 66h290" stroke-dasharray="3 5" opacity="0.45" />
+  <path d="M15 66 Q30 66 40 66 T60 66 Q75 66 83 32 T100 66 T118 100 T136 66 T154 32 T172 66 T190 100 T208 66 T226 32 T244 66 T262 100 T280 66 H305" stroke-width="2" />
+  <path d="M8 20V8h12M300 8h12v12M8 112v12h12M300 124h12v-12" opacity="0.6" />
+</svg>

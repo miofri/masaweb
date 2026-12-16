@@ -1,0 +1,11 @@
+/*
+ * CSS entry point. The order is deliberate:
+ * tokens -> browser defaults -> layout -> shared components -> page-specific styles.
+ * Keep selectors in their owning file rather than adding overrides here.
+ */
+@import './variables.css';
+@import './global.css';
+@import './layout.css';
+@import './components.css';
+@import './pages/home.css';
+@import './pages/catalog.css';

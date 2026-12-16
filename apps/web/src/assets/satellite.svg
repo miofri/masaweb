@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 460" fill="none">
+  <title>Satellite above a wireframe planet</title>
+  <desc>Original stylized technical illustration for MSA, not a physical model or live data.</desc>
+
+  <!-- Reusable patterns and clipping shapes. IDs are local to this SVG. -->
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" stroke="#254769" stroke-width="0.6" />
+    </pattern>
+
+    <clipPath id="planetClip">
+      <circle cx="300" cy="402" r="191" />
+    </clipPath>
+
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path d="M0 3h4" stroke="#000000" opacity="0.23" />
+    </pattern>
+  </defs>
+
+  <!-- Layer 1: blue-black instrument screen and grid. -->
+  <rect width="600" height="460" fill="#081323" />
+  <rect x="12" y="12" width="576" height="436" fill="url(#grid)" />
+
+  <!-- Layer 2: fixed stars. These coordinates are illustrative, not real stars. -->
+  <g id="stars" fill="#8fc5e4">
+    <circle cx="19.00" cy="33.00" r="1.4" opacity="0.8" />
+    <circle cx="156.91" cy="116.73" r="0.6" opacity="0.36" />
+    <circle cx="294.82" cy="200.46" r="0.6" opacity="0.36" />
+    <circle cx="432.73" cy="284.19" r="0.6" opacity="0.8" />
+    <circle cx="570.64" cy="367.92" r="0.6" opacity="0.36" />
+    <circle cx="108.55" cy="451.65" r="0.6" opacity="0.36" />
+    <circle cx="246.46" cy="75.38" r="0.6" opacity="0.8" />
+    <circle cx="384.37" cy="159.11" r="0.6" opacity="0.36" />
+    <circle cx="522.28" cy="242.84" r="0.6" opacity="0.36" />
+    <circle cx="60.19" cy="326.57" r="1.4" opacity="0.8" />
+    <circle cx="198.10" cy="410.30" r="0.6" opacity="0.36" />
+    <circle cx="336.01" cy="34.03" r="0.6" opacity="0.36" />
+    <circle cx="473.92" cy="117.76" r="0.6" opacity="0.8" />
+    <circle cx="11.83" cy="201.49" r="0.6" opacity="0.36" />
+    <circle cx="149.74" cy="285.22" r="0.6" opacity="0.36" />
+    <circle cx="287.65" cy="368.95" r="0.6" opacity="0.8" />
+    <circle cx="425.56" cy="452.68" r="0.6" opacity="0.36" />
+    <circle cx="563.47" cy="76.41" r="0.6" opacity="0.36" />
+    <circle cx="101.38" cy="160.14" r="1.4" opacity="0.8" />
+    <circle cx="239.29" cy="243.87" r="0.6" opacity="0.36" />
+    <circle cx="377.20" cy="327.60" r="0.6" opacity="0.36" />
+    <circle cx="515.11" cy="411.33" r="0.6" opacity="0.8" />
+    <circle cx="53.02" cy="35.06" r="0.6" opacity="0.36" />
+    <circle cx="190.93" cy="118.79" r="0.6" opacity="0.36" />
+    <circle cx="328.84" cy="202.52" r="0.6" opacity="0.8" />
+    <circle cx="466.75" cy="286.25" r="0.6" opacity="0.36" />
+    <circle cx="4.66" cy="369.98" r="0.6" opacity="0.36" />
+    <circle cx="142.57" cy="453.71" r="1.4" opacity="0.8" />
+    <circle cx="280.48" cy="77.44" r="0.6" opacity="0.36" />
+    <circle cx="418.39" cy="161.17" r="0.6" opacity="0.36" />
+    <circle cx="556.30" cy="244.90" r="0.6" opacity="0.8" />
+    <circle cx="94.21" cy="328.63" r="0.6" opacity="0.36" />
+    <circle cx="232.12" cy="412.36" r="0.6" opacity="0.36" />
+    <circle cx="370.03" cy="36.09" r="0.6" opacity="0.8" />
+    <circle cx="507.94" cy="119.82" r="0.6" opacity="0.36" />
+    <circle cx="45.85" cy="203.55" r="0.6" opacity="0.36" />
+    <circle cx="183.76" cy="287.28" r="1.4" opacity="0.8" />
+    <circle cx="321.67" cy="371.01" r="0.6" opacity="0.36" />
+    <circle cx="459.58" cy="454.74" r="0.6" opacity="0.36" />
+    <circle cx="597.49" cy="78.47" r="0.6" opacity="0.8" />
+    <circle cx="135.40" cy="162.20" r="0.6" opacity="0.36" />
+    <circle cx="273.31" cy="245.93" r="0.6" opacity="0.36" />
+    <circle cx="411.22" cy="329.66" r="0.6" opacity="0.8" />
+    <circle cx="549.13" cy="413.39" r="0.6" opacity="0.36" />
+    <circle cx="87.04" cy="37.12" r="0.6" opacity="0.36" />
+    <circle cx="224.95" cy="120.85" r="1.4" opacity="0.8" />
+    <circle cx="362.86" cy="204.58" r="0.6" opacity="0.36" />
+    <circle cx="500.77" cy="288.31" r="0.6" opacity="0.36" />
+    <circle cx="38.68" cy="372.04" r="0.6" opacity="0.8" />
+    <circle cx="176.59" cy="455.77" r="0.6" opacity="0.36" />
+    <circle cx="314.50" cy="79.50" r="0.6" opacity="0.36" />
+    <circle cx="452.41" cy="163.23" r="0.6" opacity="0.8" />
+    <circle cx="590.32" cy="246.96" r="0.6" opacity="0.36" />
+    <circle cx="128.23" cy="330.69" r="0.6" opacity="0.36" />
+    <circle cx="266.14" cy="414.42" r="1.4" opacity="0.8" />
+    <circle cx="404.05" cy="38.15" r="0.6" opacity="0.36" />
+    <circle cx="541.96" cy="121.88" r="0.6" opacity="0.36" />
+    <circle cx="79.87" cy="205.61" r="0.6" opacity="0.8" />
+    <circle cx="217.78" cy="289.34" r="0.6" opacity="0.36" />
+    <circle cx="355.69" cy="373.07" r="0.6" opacity="0.36" />
+    <circle cx="493.60" cy="456.80" r="0.6" opacity="0.8" />
+    <circle cx="31.51" cy="80.53" r="0.6" opacity="0.36" />
+    <circle cx="169.42" cy="164.26" r="0.6" opacity="0.36" />
+    <circle cx="307.33" cy="247.99" r="1.4" opacity="0.8" />
+    <circle cx="445.24" cy="331.72" r="0.6" opacity="0.36" />
+    <circle cx="583.15" cy="415.45" r="0.6" opacity="0.36" />
+    <circle cx="121.06" cy="39.18" r="0.6" opacity="0.8" />
+    <circle cx="258.97" cy="122.91" r="0.6" opacity="0.36" />
+    <circle cx="396.88" cy="206.64" r="0.6" opacity="0.36" />
+    <circle cx="534.79" cy="290.37" r="0.6" opacity="0.8" />
+    <circle cx="72.70" cy="374.10" r="0.6" opacity="0.36" />
+    <circle cx="210.61" cy="457.83" r="0.6" opacity="0.36" />
+    <circle cx="348.52" cy="81.56" r="1.4" opacity="0.8" />
+    <circle cx="486.43" cy="165.29" r="0.6" opacity="0.36" />
+    <circle cx="24.34" cy="249.02" r="0.6" opacity="0.36" />
+    <circle cx="162.25" cy="332.75" r="0.6" opacity="0.8" />
+    <circle cx="300.16" cy="416.48" r="0.6" opacity="0.36" />
+    <circle cx="438.07" cy="40.21" r="0.6" opacity="0.36" />
+    <circle cx="575.98" cy="123.94" r="0.6" opacity="0.8" />
+    <circle cx="113.89" cy="207.67" r="0.6" opacity="0.36" />
+    <circle cx="251.80" cy="291.40" r="0.6" opacity="0.36" />
+    <circle cx="389.71" cy="375.13" r="1.4" opacity="0.8" />
+    <circle cx="527.62" cy="458.86" r="0.6" opacity="0.36" />
+    <circle cx="65.53" cy="82.59" r="0.6" opacity="0.36" />
+    <circle cx="203.44" cy="166.32" r="0.6" opacity="0.8" />
+  </g>
+
+  <!-- Layer 3: stylized globe; the bottom extends beyond the viewBox. -->
+  <circle cx="300" cy="402" r="191" fill="#0e2426" stroke="#85eda3" stroke-width="1.7" />
+
+  <!-- The rotated ellipses are clipped to the globe, creating a wireframe. -->
+  <g id="planet-wireframe"
+     clip-path="url(#planetClip)" stroke="#50bd8c" stroke-width="0.95"
+     opacity="0.8" transform="rotate(-17 300 402)">
+    <ellipse cx="300" cy="252" rx="118.24" ry="24" />
+    <ellipse cx="300" cy="282" rx="148.60" ry="24" />
+    <ellipse cx="300" cy="312" rx="168.47" ry="24" />
+    <ellipse cx="300" cy="342" rx="181.33" ry="24" />
+    <ellipse cx="300" cy="372" rx="188.63" ry="24" />
+    <ellipse cx="300" cy="402" rx="191.00" ry="24" />
+    <ellipse cx="300" cy="432" rx="188.63" ry="24" />
+    <ellipse cx="300" cy="462" rx="181.33" ry="24" />
+    <ellipse cx="300" cy="492" rx="168.47" ry="24" />
+    <ellipse cx="300" cy="522" rx="148.60" ry="24" />
+    <ellipse cx="300" cy="552" rx="118.24" ry="24" />
+    <ellipse cx="300" cy="402" rx="35" ry="191" />
+    <ellipse cx="300" cy="402" rx="75" ry="191" />
+    <ellipse cx="300" cy="402" rx="120" ry="191" />
+    <ellipse cx="300" cy="402" rx="160" ry="191" />
+    <path d="M300 211v382" />
+  </g>
+
+  <!-- Layer 4: red orbit and blue construction lines. -->
+  <ellipse cx="300" cy="336" rx="268" ry="94"
+           transform="rotate(-24 300 336)"
+           stroke="#ff5148" stroke-width="1.6" stroke-dasharray="7 5" />
+  <path d="M34 192L300 42 566 192M300 42v133M34 192h532"
+        stroke="#375b86" stroke-dasharray="4 6" />
+
+  <!-- Layer 5: spacecraft drawn around local origin (0,0), then moved and tilted.
+       Change the translate numbers to move the entire spacecraft together. -->
+  <g id="spacecraft" transform="translate(300 177) rotate(-23)"
+     stroke="#ffb34b" stroke-width="1.8" stroke-linejoin="round">
+
+    <!-- Body: three polygon-like paths make a simple isometric box. -->
+    <path d="M-36 -36L7 -55 46 -35 4 -15Z" fill="#54341a" />
+    <path d="M-36 -36V41L4 63V-15Z" fill="#241c12" />
+    <path d="M4 -15L46 -35V42L4 63Z" fill="#412713" />
+    <path d="M-25 -22L-7 -12V25L-25 15Z M14 -8L34 -18V15L14 25Z" />
+    <path d="M-36 0H-64M46 0h24" />
+
+    <!-- Solar panel rectangles and their internal cell grid. -->
+    <g id="solar-panels" fill="#163258" stroke="#6acff2">
+      <path d="M-64 -34L-185 -34V35H-64Z M70 -34H191V35H70Z" />
+      <path d="M-185 -34v69 M70 -34v69" />
+      <path d="M-165 -34v69 M90 -34v69" />
+      <path d="M-145 -34v69 M110 -34v69" />
+      <path d="M-125 -34v69 M130 -34v69" />
+      <path d="M-105 -34v69 M150 -34v69" />
+      <path d="M-85 -34v69 M170 -34v69" />
+      <path d="M-185 -11h121m-121 23h121M70 -11h121M70 12h121" />
+    </g>
+
+    <!-- Antenna at the top of the spacecraft. -->
+    <path d="M7 -55V-89M-9 -89h32M7 -89v-11" />
+    <circle cx="7" cy="-102" r="2" fill="#ffb34b" />
+  </g>
+
+  <!-- Layer 6: annotation leaders, corner markers and text. -->
+  <g id="annotation-lines" stroke="#ffab42" stroke-width="1.1">
+    <path d="M343 122l45-47h170M123 203l-34 25H25" />
+    <path d="M12 30V12h18 M570 12h18v18 M12 430v18h18 M570 448h18v-18" />
+    <circle cx="343" cy="122" r="3" fill="#ffab42" />
+  </g>
+
+  <g id="annotation-labels" font-family="monospace" font-size="12" fill="#ffab42">
+    <text x="388" y="68">01 / SPACECRAFT</text>
+    <text x="25" y="244">SOLAR ARRAY</text>
+    <text x="25" y="36">MSA / ORBITAL DIAGRAM</text>
+    <text x="430" y="433">SCHEMATIC 01</text>
+  </g>
+
+  <!-- Layer 7: subtle, static CRT texture. Delete to remove scanlines. -->
+  <rect width="600" height="460" fill="url(#scanlines)" />
+</svg>

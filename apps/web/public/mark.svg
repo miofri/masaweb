@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 42 42"
+     fill="none" stroke="#ffab42" stroke-width="1.6">
+  <!-- Temporary MSA orbital logo. Replace when an official mark exists. -->
+  <circle cx="21" cy="21" r="17" />
+  <ellipse cx="21" cy="21" rx="8" ry="17" transform="rotate(40 21 21)" />
+  <path d="M4 21h34M21 4v34" />
+  <circle cx="21" cy="21" r="2.5" fill="#ffab42" stroke="none" />
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 132"
+     fill="none" stroke="#85eda3" color="#85eda3">
+  <defs>
+    <pattern id="grid" width="24" height="22" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V22" stroke="#85eda3" stroke-width="0.7" opacity="0.16" />
+    </pattern>
+  </defs>
+  <rect width="320" height="132" stroke="none" fill="url(#grid)" />
+  <!-- Orbit illustration, not an actual trajectory. -->
+  <circle cx="160" cy="66" r="38" />
+  <ellipse cx="160" cy="66" rx="89" ry="24" transform="rotate(-24 160 66)" />
+  <ellipse cx="160" cy="66" rx="89" ry="24" transform="rotate(24 160 66)" opacity="0.55" stroke-dasharray="4 5" />
+  <path d="M122 66h76M160 28v76" opacity="0.45" />
+  <circle cx="238" cy="30" r="4" fill="currentColor" />
+  <path d="M8 20V8h12M300 8h12v12M8 112v12h12M300 124h12v-12" opacity="0.6" />
+</svg>

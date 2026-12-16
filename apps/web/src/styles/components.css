@@ -1,0 +1,127 @@
+/* Shared controls, section labels and catalogue cards. */
+.section-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font: 700 11px/1.5 var(--font-mono);
+  color: var(--color-cyan);
+  text-transform: uppercase;
+}
+
+.button {
+  display: inline-flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  min-height: 46px;
+  padding: 12px 16px;
+  font: 700 13px/1.4 var(--font-mono);
+  text-transform: uppercase;
+  border: 1px solid;
+  transition:
+    background var(--transition-short),
+    color var(--transition-short),
+    border-color var(--transition-short);
+}
+
+.button-primary {
+  background: var(--color-amber);
+  border-color: var(--color-amber);
+  color: var(--color-background);
+}
+
+.button-primary:hover {
+  background: var(--color-text);
+  border-color: var(--color-text);
+}
+
+.button-secondary {
+  color: var(--color-cyan);
+  border-color: var(--color-cyan);
+  background: transparent;
+}
+
+.button-secondary:hover {
+  color: var(--color-background);
+  background: var(--color-cyan);
+}
+
+.text-link {
+  color: var(--color-amber);
+  font-weight: 700;
+}
+
+.text-link:hover {
+  text-decoration: underline;
+}
+
+.page-intro {
+  margin-bottom: 36px;
+}
+
+.page-description {
+  max-width: 550px;
+  font-size: clamp(1.05rem, 2vw, 1.25rem);
+  color: var(--color-muted);
+}
+
+.page-note {
+  display: inline-block;
+  margin-top: 20px;
+  border: 1px solid var(--color-line);
+  padding: 7px 10px;
+  color: var(--color-green);
+  font: 400 11px/1.55 var(--font-mono);
+  text-transform: uppercase;
+}
+
+.data-state {
+  min-height: 120px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+  border: 1px dashed var(--color-line);
+  color: var(--color-muted);
+  text-align: center;
+}
+
+.catalog-card {
+  min-width: 0;
+  overflow: hidden;
+  background: var(--color-panel);
+  border: 1px solid var(--color-line);
+}
+
+.card-content {
+  padding: 16px;
+}
+
+.card-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font: 400 11px/1.4 var(--font-mono);
+  text-transform: uppercase;
+  color: var(--color-cyan);
+}
+
+.card-status {
+  color: var(--color-green);
+}
+
+.card-content h2 {
+  margin-block: 10px 8px;
+  color: var(--color-amber);
+  font: 700 21px/1.25 var(--font-mono);
+  text-transform: none;
+}
+
+.card-content > p:not(.card-meta) {
+  color: var(--color-muted);
+  font-size: 15px;
+}

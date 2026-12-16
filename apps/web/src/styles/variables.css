@@ -1,0 +1,33 @@
+:root {
+  color-scheme: dark;
+
+  /* Spectrum palette: semantic names describe where colours belong. */
+  --color-background: #090d16;
+  --color-header: #0b111c;
+  --color-panel: #111c2c;
+  --color-panel-hover: #1b2b42;
+  --color-line: #34485d;
+  --color-text: #e5e9e5;
+  --color-muted: #a9b5c3;
+  --color-amber: #ffab42;
+  --color-red: #ff5148;
+  --color-cyan: #6acff2;
+  --color-green: #85eda3;
+  --color-instrument: #21426b;
+  --color-grid: rgba(97, 155, 201, 0.045);
+
+  --font-display: 'Barlow Condensed', 'Arial Narrow', Arial, sans-serif;
+  --font-mono: 'IBM Plex Mono', 'Courier New', monospace;
+  --font-body: Arial, Helvetica, sans-serif;
+
+  --content-width: 1180px;
+  --page-gutter: 20px;
+  --transition-short: 150ms ease;
+}
+
+/* Breakpoints are shared conventions: 640px (tablet), 900px (desktop). */
+@media (min-width: 640px) {
+  :root {
+    --page-gutter: 32px;
+  }
+}
