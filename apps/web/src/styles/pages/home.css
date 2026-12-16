@@ -1,4 +1,6 @@
 /* The home page: mobile-first stacked layout, side-by-side on desktop. */
+/*Landing page positioning, typography and satellite frame*/
+
 .hero {
   display: grid;
   align-items: center;

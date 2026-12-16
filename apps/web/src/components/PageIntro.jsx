@@ -1,6 +1,6 @@
 import SectionLabel from './SectionLabel.jsx';
 
-export default function PageIntro({ number, title, description, note }) {
+export const PageIntro = ({ number, title, description, note }) => {
   return (
     <div className="page-intro">
       <SectionLabel number={number}>Association</SectionLabel>
@@ -14,4 +14,4 @@ export default function PageIntro({ number, title, description, note }) {
       {note && <p className="page-note">{note}</p>}
     </div>
   );
-}
+};

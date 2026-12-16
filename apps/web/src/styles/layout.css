@@ -1,4 +1,6 @@
 /* Shared width constraint. The content never touches the screen edges. */
+/*Shared header, footer, navigation, containers and page structure*/
+
 .container {
   width: min(calc(100% - 2 * var(--page-gutter)), var(--content-width));
   margin-inline: auto;

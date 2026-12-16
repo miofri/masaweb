@@ -1,4 +1,6 @@
 /* Team and Projects share the same grid and card layout. */
+/*Project and team grids, portraits and illustrations*/
+
 .catalog-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr);

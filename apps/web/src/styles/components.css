@@ -1,4 +1,7 @@
 /* Shared controls, section labels and catalogue cards. */
+/*Reusable buttons, cards, labels and other interface elements*/
+
+
 .section-label {
   display: flex;
   align-items: center;
